@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site under maintenance</title>
+<style>
+  :root { color-scheme: light; --bg:#f3f6fb; --ink:#172338; --muted:#526079; --blue:#2457d6; --yellow:#ffc933; }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; display: flex; flex-direction: column;
+    background: var(--bg); color: var(--ink);
+    font: 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  .tape {
+    height: 14px;
+    background: repeating-linear-gradient(-45deg, var(--yellow) 0 18px, var(--ink) 18px 36px);
+  }
+  main { flex: 1; width: min(100% - 3rem, 38rem); margin: auto; align-content: center; padding: 3rem 0; }
+  h1 { font-size: clamp(2.25rem, 8vw, 3.75rem); line-height: 1.08; letter-spacing: -0.03em; margin-bottom: 1.25rem; }
+  p { color: var(--muted); margin-bottom: 1.5rem; }
+  button {
+    font: inherit; font-weight: 600; cursor: pointer;
+    background: var(--blue); color: #fff; border: 0; border-radius: 6px; padding: 0.75rem 1.5rem;
+  }
+  button:hover { background: #1b45ad; }
+  button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+</style>
+</head>
+<body>
+  <div class="tape" aria-hidden="true"></div>
+  <main>
+    <h1>We’re down for maintenance</h1>
+    <p>We’re making some updates to the site. It should be back shortly, so please try again in a little while.</p>
+    <button type="button" onclick="location.reload()">Reload page</button>
+  </main>
+  <footer style="padding:1.5rem;text-align:center;color:var(--muted);font-size:.9rem">Aman K. Thakur</footer>
+</body>
+</html>
